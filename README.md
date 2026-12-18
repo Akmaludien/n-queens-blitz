@@ -1,5 +1,9 @@
 # N-Queens Blitz
 
+[![make.fun](https://make.fun/badge/u-kiencx-n-queens-blitz-fastest-exact-solution-counter-a910d1cd.svg)](https://make.fun/c/u-kiencx-n-queens-blitz-fastest-exact-solution-counter-a910d1cd)
+[![rank](https://make.fun/badge/u-kiencx-n-queens-blitz-fastest-exact-solution-counter-a910d1cd/Akmaludien/n-queens-blitz/rank.svg)](https://make.fun/c/u-kiencx-n-queens-blitz-fastest-exact-solution-counter-a910d1cd)
+[![reward](https://make.fun/badge/u-kiencx-n-queens-blitz-fastest-exact-solution-counter-a910d1cd/Akmaludien/n-queens-blitz/reward.svg)](https://make.fun/c/u-kiencx-n-queens-blitz-fastest-exact-solution-counter-a910d1cd)
+
 Exact counter for N-queens placements with forbidden squares, written
 for the make.fun bounty "N-Queens Blitz: Fastest Exact Solution
 Counter". `main.py` reads one board (`N`, then `K`, then `K` forbidden
